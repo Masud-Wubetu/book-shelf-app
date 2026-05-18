@@ -1,17 +1,28 @@
-# bookshelf
+# 📚 BookShelf — Flutter CRUD App
 
-A new Flutter project.
+A Flutter app to search and manage your personal book collection
+using the Open Library API.
 
-## Getting Started
+## Features
+- 🔍 Search millions of books via Open Library API
+- ➕ Add books to your personal shelf (CREATE)
+- 📖 View your saved books (READ)
+- ✏️ Add/edit personal notes (UPDATE)
+- 🗑️ Remove books from shelf (DELETE)
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter + Dart
+- flutter_bloc (BLoC state management)
+- dio (network requests)
+- cached_network_image
+- Open Library API (free, no auth)
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
+![alt text](image.png)
+![alt text](image-1.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Setup
+1. Clone the repo
+2. Run `flutter pub get`
+3. Run `flutter run`
